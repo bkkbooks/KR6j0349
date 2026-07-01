@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0349/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛壽命陀羅尼經法
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1134A.xml
+    old_id: T20n1134A
+hash: sha256:7814c66d8e1d459a35480236a3da4d2c25db4e8f40c4807cbda67557aa4012b2

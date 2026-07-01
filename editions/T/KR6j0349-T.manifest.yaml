@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0349/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0349/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛壽命陀羅尼經法
+  identifiers:
+    krp: KR6j0349
+    cbeta: T20n1134A
+    cbeta_old_id: T20n1134A
+    authorityid: CA0001758
+    json_key: T1134A
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1134A.xml
+    old_id: T20n1134A
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0349_000-T.yaml, hash: 'sha256:7814c66d8e1d459a35480236a3da4d2c25db4e8f40c4807cbda67557aa4012b2'}
+  - {seq: 1, filename: KR6j0349_001-T.yaml, hash: 'sha256:0ecca6dc5c6da16dfcebf6bdf151298022df9157a574611ee7623a42cedcd86b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0349_000-T.markers.yaml, hash: 'sha256:90ae63f9aabc6537ea091c4629e22b1cea1d2bd0108f5275d38e26d51523dcbb'}
+  - {seq: 1, role: markers, filename: assets/KR6j0349_001-T.markers.yaml, hash: 'sha256:862b1faaa66c328355db7f28ea41d5ef24e83ba3568d292e8b28f00c70522a5a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0349_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1833
+  label: 金剛壽命陀羅尼經法
+  type: juan
+  level: 1
+hash: sha256:6d482c18112ab58367343e7b1793a0cd647ce783749c720532e21530d7613a9c

@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6j0349/v1
+canonical_location: https://kanripo.org/bkk/KR6j0349/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金剛壽命陀羅尼經法
+  identifiers:
+    alt_id:
+    - T20n1134A
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1134A.xml
+    old_id: T20n1134A
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 原
+  label: 原
+  source_xml_id: wit2
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0349_000.yaml, hash: 'sha256:7814c66d8e1d459a35480236a3da4d2c25db4e8f40c4807cbda67557aa4012b2'}
+  - {seq: 1, filename: KR6j0349_001.yaml, hash: 'sha256:dd9cdc2adf38777011ab7c9bb8ade52c63cf41df3dee1bc19d19d1689c388995'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0349_001.markers.yaml, hash: 'sha256:e108bc5cc8cc59a7fc8bd0f9a36488b109ceb3cc95a61a68dd98f90ecf634988'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0349_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1833
+  label: 金剛壽命陀羅尼經法
+  type: juan
+  level: 1
+hash: sha256:d36dbfd3f4a3ee348a7c094880109c8696a5225777302c35bb662bb775609bd0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
