@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0349_000.yaml, hash: 'sha256:7814c66d8e1d459a35480236a3da4d2c25db4e8f40c4807cbda67557aa4012b2'}
-  - {seq: 1, filename: KR6j0349_001.yaml, hash: 'sha256:dd9cdc2adf38777011ab7c9bb8ade52c63cf41df3dee1bc19d19d1689c388995'}
+  - {seq: 1, filename: KR6j0349_001.yaml, hash: 'sha256:0ecca6dc5c6da16dfcebf6bdf151298022df9157a574611ee7623a42cedcd86b'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0349_001.markers.yaml, hash: 'sha256:e108bc5cc8cc59a7fc8bd0f9a36488b109ceb3cc95a61a68dd98f90ecf634988'}
+  - {seq: 0, role: markers, filename: assets/KR6j0349_000.markers.yaml, hash: 'sha256:5bf884f0dfe82dd2f448584276a0d7b5c85f3e0ff0c2f45ca584c2fdc0961764'}
+  - {seq: 1, role: markers, filename: assets/KR6j0349_001.markers.yaml, hash: 'sha256:23cf8a858fed83425e9a25e5d17bf372b6dc3c6e385f5113f7c159be817f351e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 金剛壽命陀羅尼經法
   type: juan
   level: 1
-hash: sha256:d36dbfd3f4a3ee348a7c094880109c8696a5225777302c35bb662bb775609bd0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:1112f8e4ca6156afc020974388babd89578249319983e4a725105f89da67fce1
